@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: Inter, Arial, sans-serif;
+    background-color: #e0e0e0;
+    background-image: url('./assets/PanamaOutline.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+  }
+}
